@@ -1,0 +1,39 @@
+Parameter,Description,Range,Unit,Default,Step,Num Steps
+SIM_ACC1_RND,Accelerometer noise (IMU1),0.0 ~ 0.10,m/s2,0,0.01,11
+SIM_ACC2_RND,Accelerometer noise (IMU2),0.0 ~ 0.10,m/s2,0,0.01,11
+SIM_BAR2_DRIFT,Barometer drift (secondary),0.0 ~ 5.0,m,0,0.5,11
+SIM_BAR2_GLITCH,Barometer glitch height (secondary),0.0 ~ 10.0,m,0,1.0,11
+SIM_BAR2_RND,Barometer noise (secondary),0.0 ~ 5.0,m,0,0.5,11
+SIM_BARO_DRIFT,Barometer drift (primary),0.0 ~ 5.0,m,0,0.5,11
+SIM_BARO_GLITCH,Barometer glitch height (primary),0.0 ~ 10.0,m,0,1.0,11
+SIM_BARO_RND,Barometer noise (primary),0.0 ~ 5.0,m,0,0.5,11
+SIM_BARO_WCF_BAK,Wind pressure effect from back,-0.2 ~ 0.2,unitless,0,0.04,11
+SIM_BARO_WCF_DN,Wind pressure effect from above,-0.2 ~ 0.2,unitless,0,0.04,11
+SIM_BARO_WCF_FWD,Wind pressure effect from front,-0.2 ~ 0.2,unitless,0,0.04,11
+SIM_BARO_WCF_LFT,Wind pressure effect from left,-0.2 ~ 0.2,unitless,0,0.04,11
+SIM_BARO_WCF_RGT,Wind pressure effect from right,-0.2 ~ 0.2,unitless,0,0.04,11
+SIM_BARO_WCF_UP,Wind pressure effect from below,-0.2 ~ 0.2,unitless,0,0.04,11
+SIM_GPS_DRIFTALT,GPS altitude drift,0.0 ~ 5.0,m,0,0.5,11
+SIM_GPS_GLITCH_X,GPS glitch X,0.0 ~ 0.0001,deg,0,1e-05,11
+SIM_GPS_GLITCH_Y,GPS glitch Y,0.0 ~ 0.0001,deg,0,1e-05,11
+SIM_GPS_GLITCH_Z,GPS glitch Z,0.0 ~ 10.0,m,0,1.0,11
+SIM_GPS_NOISE,GPS position noise (primary),0.0 ~ 5.0,m,0,0.5,11
+SIM_GPS2_DRFTALT,GPS2 altitude drift,0.0 ~ 5.0,m,0,0.5,11
+SIM_GPS2_GLTCH_X,GPS2 glitch X,0.0 ~ 0.0001,deg,0,1e-05,11
+SIM_GPS2_GLTCH_Y,GPS2 glitch Y,0.0 ~ 0.0001,deg,0,1e-05,11
+SIM_GPS2_GLTCH_Z,GPS2 glitch Z,0.0 ~ 10.0,m,0,1.0,11
+SIM_GPS2_NOISE,GPS position noise (secondary),0.0 ~ 5.0,m,0,0.5,11
+SIM_GYR1_RND,Gyroscope noise (IMU1),0.0 ~ 0.40,deg/s,0,0.04,11
+SIM_GYR2_RND,Gyroscope noise (IMU2),0.0 ~ 0.40,deg/s,0,0.04,11
+SIM_MAG_RND,Magnetometer noise,0.0 ~ 5.0,uT,0,0.5,11
+SIM_TEMP_BFACTOR,Baro temperature-pressure coupling factor,0.0 ~ 1.0,unitless,0,0.1,11
+SIM_TEMP_BRD_OFF,Barometer board temperature offset,0.0 ~ 10.0,degC,0,1.0,11
+SIM_TEMP_START,Barometer start temperature,-30.0 ~ 50.0,degC,20,8.0,11
+SIM_TEMP_TCONST,Barometer warmup temperature time constant,0.0 ~ 60.0,s,0,6.0,11
+SIM_WIND_DIR,Wind direction (horizontal),0 ~ 360,deg,0,45.0,9
+SIM_WIND_DIR_Z,Vertical wind direction,-90 ~ 90,deg,0,18.0,11
+SIM_WIND_SPD,Wind speed,0.0 ~ 10.0,m/s,0,1.0,11
+SIM_WIND_T,Enable turbulence model,0 ~ 2,enum,0,1.0,3
+SIM_WIND_T_ALT,Altitude at which wind reaches full strength,20 ~ 100,m,20,8.0,11
+SIM_WIND_T_COEF,Linear wind profile reduction coefficient,0.005 ~ 0.05,unitless,0,0.0045,11
+SIM_WIND_TURB,Emulated wind turbulence variation,0.0 ~ 2.0,unitless,0,0.2,11
